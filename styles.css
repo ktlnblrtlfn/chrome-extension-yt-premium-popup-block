@@ -1,0 +1,3 @@
+ytd-popup-container:has(upsell-view-model) {
+  display: none !important;
+}

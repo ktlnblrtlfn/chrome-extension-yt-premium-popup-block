@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Premium Popup Engelleyici",
+  "version": "1.0",
+  "description": "YouTube'daki Premium satın alma penceresini gizler. https://github.com/ktlnblrtlfn",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ]
+}
